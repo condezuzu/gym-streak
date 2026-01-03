@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gym Streak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div>
+        <h1 class="title">Mi Progreso</h1>
+        <p class="subtitle">Contador + racha con descansos fijos</p>
+      </div>
+
+      <a class="btn btn-ghost" href="gallery.html">
+        🖼️ Galería
+      </a>
+    </header>
+
+    <main class="stack">
+
+<section class="card">
+  <div class="row">
+    <div>
+      <h2 class="card-title">Hoy</h2>
+      <p class="muted" id="todayLabel">Viernes • Día de gym</p>
+    </div>
+    <span class="pill" id="todayPill">Gym</span>
+  </div>
+  <p class="big" id="todayMessage">Si vas hoy, ¡tu racha sube!</p>
+</section>
+
+
+      <section class="card">
+        <h2 class="card-title">Racha</h2>
+
+        <div class="grid2">
+          <div class="stat">
+            <div class="stat-label">Actual</div>
+            <div class="stat-value" id="streakValue">0</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Mejor</div>
+            <div class="stat-value" id="bestStreakValue">0</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="markTodayBtn" type="button">
+            📸 Fui hoy
+          </button>
+
+          <button class="btn btn-soft" id="undoTodayBtn" type="button" disabled>
+            ↩️ Deshacer
+          </button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Descansos fijos</h2>
+        <p class="muted">Elegí qué días no cuentan para cortar la racha.</p>
+
+        <div class="week">
+          <label class="day"><input type="checkbox">L</label>
+          <label class="day"><input type="checkbox">M</label>
+          <label class="day"><input type="checkbox">X</label>
+          <label class="day"><input type="checkbox">J</label>
+          <label class="day"><input type="checkbox">V</label>
+          <label class="day"><input type="checkbox">S</label>
+          <label class="day"><input type="checkbox">D</label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Año</h2>
+        <p class="muted">Vista tipo GitHub</p>
+          <div id="yearCalendar" class="year-calendar"></div>
+          <div class="legend">
+         <span class="dot rest"></span><span class="muted">Descanso</span>
+         <span class="dot miss"></span><span class="muted">No fui</span>
+         <span class="dot gym"></span><span class="muted">Fui</span>
+         </div>
+      </section>
+
+    </main>
+
+    <footer class="footer muted small">
+      Hecho por Agustín Conde • Gym Streak
+    </footer>
+
+  </div>
+<input
+  id="photoInput"
+  type="file"
+  accept="image/*"
+  capture="environment"
+  style="display:none"
+/>
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

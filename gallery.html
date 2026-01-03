@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galería • Gym Streak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <a class="btn btn-ghost" href="index.html">← Volver</a>
+      <div>
+        <h1 class="title">Galería</h1>
+        <p class="subtitle">Tus días registrados</p>
+      </div>
+      <div style="width:90px"></div>
+    </header>
+
+    <main class="stack">
+      <section class="card">
+        <h2 class="card-title">Fotos</h2>
+
+        <div id="galleryGrid" class="gallery-grid">
+          <!-- Las fotos se cargan acá -->
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
